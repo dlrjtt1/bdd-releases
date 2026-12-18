@@ -1,8 +1,8 @@
-# Big Distortion Daddy
+# BDD (Big Distortion Daddy)
 
 **A distortion you build from noises** — a free plug-in by LABO 1557.
 
-Big Distortion Daddy mixes noises into your track and drives the result. Pick up to three noises —
+BDD mixes noises into your track and drives the result. Pick up to three noises —
 hiss, crackle, hum, rain, a modem, or a WAV file of your own — set how loud each one is and whether
 it goes in before or after the distortion, then push Drive A and Drive B.
 
@@ -21,18 +21,21 @@ it goes in before or after the distortion, then push Drive A and Drive B.
 - 27 presets, and you can save your own
 - The window can be enlarged up to 200 %
 
-This is an early version (0.2.0): always check the result by ear.
+This is an early version (0.2.1): always check the result by ear.
 
 ## Download
+
+Up to 0.2.0 the plug-in was listed in hosts as "Big Distortion Daddy". From 0.2.1 it is "BDD"; the installer
+removes the old one.
 
 Get the installer for your system from **[Releases](../../releases)**:
 
 | System | File |
 |---|---|
-| Windows 10 / 11 (64-bit), VST3 | `BigDistortionDaddy-<version>-Windows-Setup.exe` |
-| macOS 11 or later (Apple Silicon and Intel), VST3 + AU | `BigDistortionDaddy-<version>-macOS.pkg` |
+| Windows 10 / 11 (64-bit), VST3 | `BDD-<version>-Windows-Setup.exe` |
+| macOS 11 or later (Apple Silicon and Intel), VST3 + AU | `BDD-<version>-macOS.pkg` |
 
-Read `Big Distortion Daddy - Read Me First.txt` (attached to each release) before installing.
+Read `BDD - Read Me First.txt` (attached to each release) before installing.
 The installers are not code-signed yet:
 
 - **Windows:** "Windows protected your PC" → *More info* → *Run anyway*.
@@ -42,7 +45,7 @@ The installers are not code-signed yet:
 ## Terms (short version)
 
 Free for personal and commercial use (for example, mixes you make with it). Do not sell
-Big Distortion Daddy itself or redistribute it for a fee. Provided "as is", without warranty of any kind.
+BDD itself or redistribute it for a fee. Provided "as is", without warranty of any kind.
 More LABO 1557 tools: https://dlrjtt1.github.io/labo1557/
 
 VST is a trademark of Steinberg Media Technologies GmbH.
