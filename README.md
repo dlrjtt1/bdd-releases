@@ -14,11 +14,14 @@ it goes in before or after the distortion, then push Drive A and Drive B.
   Foldback, Crush, Warm, Thick, and Curve, which you draw yourself with nine points
 - **Low Keep** — leaves everything below a chosen frequency clean, so the bass stays solid
 - **Auto Gain** — keeps the loudness close to the input while you turn Drive up
+- **Modulation** (new in 0.2.0) — two LFOs and an envelope follower. Drag **L1**, **L2** or **ENV** onto a slider
+  and it moves by itself: a band shows how far, a tick shows where it is now. Up to 12 routes; LFOs can follow
+  the host tempo, and one LFO shape is yours to draw
 - **Gamble** — random noises for every slot that is not locked; Undo brings back what you had
-- 20 presets, and you can save your own
+- 27 presets, and you can save your own
 - The window can be enlarged up to 200 %
 
-This is a first version (0.1.0): always check the result by ear.
+This is an early version (0.2.0): always check the result by ear.
 
 ## Download
 
