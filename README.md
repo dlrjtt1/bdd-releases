@@ -21,7 +21,7 @@ it goes in before or after the distortion, then push Drive A and Drive B.
 - 27 presets, and you can save your own
 - The window can be enlarged up to 200 %
 
-This is an early version (0.2.1): always check the result by ear.
+This is an early version (0.2.2): always check the result by ear.
 
 ## Download
 
